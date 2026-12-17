@@ -1,0 +1,25 @@
+{
+  "case_id": null,
+  "title": "Test Check 2",
+  "project": "Build 1 Test - QualAI",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Launch URL\n2. Test Step 1\n3. Test Step 2",
+  "expected_result": "1. Launch URL completes successfully\n2. Test Step 1 completes successfully\n3. Test Step 2 completes successfully",
+  "test_data": null,
+  "recorded_steps": [
+    {
+      "text": "Launch URL",
+      "step_number": 1
+    },
+    {
+      "text": "Test Step 1",
+      "step_number": 2
+    },
+    {
+      "text": "Test Step 2",
+      "step_number": 3
+    }
+  ],
+  "approved": true
+}
